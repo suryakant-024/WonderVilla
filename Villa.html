@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>WonderVilla – Luxury Properties</title>
+	<!-- Google Fonts -->
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="Villa.css">
+
+	<!-- NAVBAR -->
+	<header class="navbar glass" id="navbar">
+		<div class="nav-inner container">
+			<div class="brand">
+				<div class="logo">WV</div>
+				<div>
+					<h1>WonderVilla</h1>
+					<p>Luxury Properties</p>
+				</div>
+			</div>
+			<nav class="navlinks">
+				<a href="#about">About</a>
+				<a href="#properties">Properties</a>
+				<a href="#process">Process</a>
+				<a href="#reviews">Reviews</a>
+				<a class="nav-cta" href="#contact">Get Callback</a>
+			</nav>
+		</div>
+	</header>
+
+	<!-- HERO -->
+	<main>
+		<section class="hero container">
+			<div class="hero-left">
+				<div class="badge reveal">✦ Premium Real Estate</div>
+				<h2 class="reveal">Find Your <span class="gold">Dream</span> Property</h2>
+				<p class="subtitle reveal">Curated luxury homes and high-value properties across prime locations. Let our experts find the perfect match for your lifestyle and investment goals.</p>
+				<div class="hero-ctas reveal">
+					<button class="btn primary" id="hero-callback">Request Callback →</button>
+					<a class="btn outline" href="#properties">View Properties</a>
+				</div>
+
+				<div class="hero-stats reveal" style="margin-top:32px">
+					<div class="stat">500+ Happy Families</div>
+					<div class="stat">50+ Premium Properties</div>
+					<div class="stat">10+ Years Experience</div>
+					<div class="stat">4.9★ Client Rating</div>
+				</div>
+			</div>
+
+			<div class="hero-right">
+				<div class="hero-image glass">
+					<img src="hero-small.jpg" alt="Hero property image">
+				</div>
+			</div>
+		</section>
+
+		<!-- WHY CHOOSE US -->
+		<section id="about" class="why container">
+			<div class="why-grid">
+				<div>
+					<h3 style="font-family:Playfair Display;margin:0;font-size:28px">Why Choose WonderVilla</h3>
+					<p style="color:var(--muted);margin-top:8px">We combine expert market knowledge with personalised service to deliver premium properties and a seamless buying experience.</p>
+
+					<div class="features-grid">
+						<div class="feature-card glass" style="cursor:pointer" onclick="openFeatureModal('Award Winning')">
+							<div style="font-size:20px">🏆</div>
+							<div>
+								<strong>Award Winning</strong>
+								<div style="color:var(--muted);font-size:13px">Recognised for excellence in real estate service.</div>
+							</div>
+						</div>
+						<div class="feature-card glass" style="cursor:pointer" onclick="openFeatureModal('Easy Process')">
+							<div style="font-size:20px">🔑</div>
+							<div>
+								<strong>Easy Process</strong>
+								<div style="color:var(--muted);font-size:13px">Transparent steps from visit to moving in.</div>
+							</div>
+						</div>
+						<div class="feature-card glass" style="cursor:pointer" onclick="openFeatureModal('Premium Listings')">
+							<div style="font-size:20px">💎</div>
+							<div>
+								<strong>Premium Listings</strong>
+								<div style="color:var(--muted);font-size:13px">Handpicked properties with high ROI potential.</div>
+							</div>
+						</div>
+						<div class="feature-card glass" style="cursor:pointer" onclick="openFeatureModal('Post-Sale Support')">
+							<div style="font-size:20px">🤝</div>
+							<div>
+								<strong>Post-Sale Support</strong>
+								<div style="color:var(--muted);font-size:13px">Dedicated assistance even after handover.</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="why-right glass">
+					<img src="Property-small.jpg" 
+					     alt="Luxury property" 
+					     style="width:100%; 
+					            height:100%; 
+					            min-height:500px;
+					            object-fit:cover; 
+					            object-position:center;
+					            border-radius:16px;
+					            mask-image:linear-gradient(to bottom, transparent 0%, black 10%, black 90%, transparent 100%);
+					            -webkit-mask-image:linear-gradient(to bottom, transparent 0%, black 10%, black 90%, transparent 100%);"/>
+					<div class="why-badge">10+ Years of Trust</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- FEATURED PROPERTIES -->
+		<section id="properties" class="container">
+			<h3 style="font-family:Playfair Display">Featured Properties</h3>
+			<p style="color:var(--muted)">Explore some of our premium offerings curated for discerning buyers.</p>
+			<div class="property-grid" style="margin-top:18px">
+				<div class="prop-card" style="cursor:pointer" onclick="openPropertyModal('bayside')">
+					<div class="prop-image">
+						<img src="Bay-Side-Residence-small.jpg" alt="Bayside Residence" style="width: 100%; height: 220px; object-fit: cover; object-position: center; display: block;">
+						<div class="prop-badge">NEW</div>
+					</div>
+					<div class="prop-body">
+						<div class="prop-type">Apartment</div>
+						<div class="prop-name">Bayside Residence</div>
+						<div class="prop-location">📍 Bandra, Mumbai</div>
+						<div class="prop-footer">
+							<div class="prop-details">3 Beds • 3 Baths • 1600 sqft</div>
+							<div class="prop-price">₹2.4Cr</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="prop-card" style="cursor:pointer" onclick="openPropertyModal('serenity')">
+					<div class="prop-image">
+						<img src="Serenity-Estate-small.webp" alt="Serenity Estate" style="width: 100%; height: 220px; object-fit: cover; object-position: center; display: block;">
+						<div class="prop-badge">HOT</div>
+					</div>
+					<div class="prop-body">
+						<div class="prop-type">Villa</div>
+						<div class="prop-name">Serenity Estate</div>
+						<div class="prop-location">📍 Lonavala</div>
+						<div class="prop-footer">
+							<div class="prop-details">5 Beds • 6 Baths • 5200 sqft</div>
+							<div class="prop-price">₹4.9Cr</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="prop-card" style="cursor:pointer" onclick="openPropertyModal('skyline')">
+					<div class="prop-image">
+						<img src="Skylines.jpg" alt="Skyline Tower" style="width: 100%; height: 220px; object-fit: cover; object-position: center; display: block;">
+						<div class="prop-badge">PREMIUM</div>
+					</div>
+					<div class="prop-body">
+						<div class="prop-type">Penthouse</div>
+						<div class="prop-name">Skyline Tower</div>
+						<div class="prop-location">📍 South Goa</div>
+						<div class="prop-footer">
+							<div class="prop-details">4 Beds • 4 Baths • 3200 sqft</div>
+							<div class="prop-price">₹7.8Cr</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- PROCESS -->
+		<section id="process" class="process container">
+			<h3 style="font-family:Playfair Display">How It Works</h3>
+			<div class="steps" style="margin-top:18px">
+				<div class="step">
+					<div class="num">01</div>
+					<div>
+						<strong>Share Requirements</strong>
+						<div style="color:var(--muted);font-size:13px">Tell us what you're looking for.</div>
+					</div>
+				</div>
+
+				<div class="connector" aria-hidden></div>
+
+				<div class="step">
+					<div class="num">02</div>
+					<div>
+						<strong>Expert Consultation</strong>
+						<div style="color:var(--muted);font-size:13px">Personalised advice from our experts.</div>
+					</div>
+				</div>
+
+				<div class="connector" aria-hidden></div>
+
+				<div class="step">
+					<div class="num">03</div>
+					<div>
+						<strong>Site Visits</strong>
+						<div style="color:var(--muted);font-size:13px">Visit shortlisted properties at your convenience.</div>
+					</div>
+				</div>
+
+				<div class="connector" aria-hidden></div>
+
+				<div class="step">
+					<div class="num">04</div>
+					<div>
+						<strong>Move In 🎉</strong>
+						<div style="color:var(--muted);font-size:13px">Complete the purchase and settle in.</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- TESTIMONIALS -->
+		<section id="reviews" class="container">
+			<h3 style="font-family:Playfair Display">What Our Clients Say</h3>
+			<div class="test-grid" style="margin-top:18px">
+				<div class="testimonial glass">
+					<div style="display:flex;gap:12px;align-items:center">
+						<div class="avatar">AK</div>
+						<div>
+							<div style="color:var(--gold)">★★★★★</div>
+							<div style="font-style:italic;color:var(--muted);margin-top:8px">Working with WonderVilla was seamless — they found us the ideal home quickly.</div>
+							<div style="margin-top:8px;font-weight:700">Asha Kumar, Pune</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="testimonial glass">
+					<div style="display:flex;gap:12px;align-items:center">
+						<div class="avatar">RS</div>
+						<div>
+							<div style="color:var(--gold)">★★★★★</div>
+							<div style="font-style:italic;color:var(--muted);margin-top:8px">Excellent service and post-sale support. Highly recommended!</div>
+							<div style="margin-top:8px;font-weight:700">Rohit Sharma, Mumbai</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="testimonial glass">
+					<div style="display:flex;gap:12px;align-items:center">
+						<div class="avatar">SN</div>
+						<div>
+							<div style="color:var(--gold)">★★★★★</div>
+							<div style="font-style:italic;color:var(--muted);margin-top:8px">Professional team and honest advice — made our move stress-free.</div>
+							<div style="margin-top:8px;font-weight:700">Sana Noor, Goa</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CONTACT / LEAD FORM -->
+		<section id="contact" class="container">
+			<div class="contact-grid">
+				<div class="contact-info">
+					<h3 style="font-family:Playfair Display">Let's Find Your Perfect Home</h3>
+					<p style="color:var(--muted)">Share a few details and our experts will reach out to you shortly.</p>
+
+					<div class="contact-details">
+						<div style="display:flex;gap:12px;align-items:center">
+							<div class="icon-box">📞</div>
+							<div>
+								<strong>Call</strong>
+								<div style="color:var(--muted);font-size:13px">+91 98765 43210</div>
+							</div>
+						</div>
+
+						<div style="display:flex;gap:12px;align-items:center">
+							<div class="icon-box">📧</div>
+							<div>
+								<strong>Email</strong>
+								<div style="color:var(--muted);font-size:13px"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d0b8b5bcbcbf90a7bfbeb4b5a2a6b9bcbcb1feb5a8b1bda0bcb5">[email&#160;protected]</a></div>
+							</div>
+						</div>
+
+						<div style="display:flex;gap:12px;align-items:center">
+							<div class="icon-box">🕐</div>
+							<div>
+								<strong>Hours</strong>
+								<div style="color:var(--muted);font-size:13px">Mon–Sat 9:00–18:00</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div>
+					<div class="form-card glass contact-card">
+						<h4 style="margin:0;font-family:Playfair Display">Request a Callback</h4>
+						<form id="leadForm" style="margin-top:12px">
+							<div class="row">
+								<div class="col"><input type="text" id="name" placeholder="Full Name"></div>
+							</div>
+
+							<div class="row">
+								<div class="col"><input type="tel" id="phone" placeholder="Phone Number"></div>
+								<div class="col"><input type="email" id="email" placeholder="Email Address"></div>
+							</div>
+
+							<div class="row">								<div class="col">
+									<select id="budget">
+										<option>Under ₹30L</option>
+										<option>₹30L–₹60L</option>
+										<option>₹60L–₹1Cr</option>
+										<option>₹1Cr–₹2Cr</option>
+										<option>Above ₹2Cr</option>
+									</select>
+								</div>
+								<div class="col"><input id="location" type="text" placeholder="Preferred Location"></div>
+							</div>
+
+							<div style="margin-top:6px;font-size:13px;color:var(--muted)">Property Type</div>
+							<div class="pills" id="typePills">
+								<div class="pill">2BHK</div>
+								<div class="pill">3BHK</div>
+								<div class="pill">Villa</div>
+								<div class="pill">Plot</div>
+							</div>
+
+							<div style="margin-top:8px;font-size:13px;color:var(--muted)">When are you planning to buy?</div>
+							<div class="pills" id="timePills">
+								<div class="pill">Immediate</div>
+								<div class="pill">Within 3 Months</div>
+								<div class="pill">Just Checking</div>
+							</div>
+
+							<button class="submit" type="submit" style="margin-top:12px">Request Callback →</button>
+						</form>
+
+						<div id="success" style="display:none;margin-top:12px;padding:12px;border-radius:10px;background:linear-gradient(90deg,var(--gold),var(--light-gold));color:#081018;font-weight:800">✅ Thank you! We'll call you shortly.</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	</main>
+
+	<!-- FOOTER -->
+	<footer>
+		<div class="container footer-grid">
+			<div>
+				<h4 style="margin:0">WonderVilla</h4>
+				<p style="color:var(--muted);max-width:320px">Luxury property specialists connecting buyers with premium homes and investment-grade real estate across India.</p>
+			</div>
+			<div>
+				<strong>Properties</strong>
+				<ul style="list-style:none;padding:0;margin-top:8px;color:var(--muted)">
+					<li>Villas</li>
+					<li>Apartments</li>
+					<li>Penthouses</li>
+				</ul>
+			</div>
+			<div>
+				<strong>Company</strong>
+				<ul style="list-style:none;padding:0;margin-top:8px;color:var(--muted)">
+					<li>About</li>
+					<li>Careers</li>
+					<li>Privacy</li>
+				</ul>
+			</div>
+			<div>
+				<strong>Contact</strong>
+				<div style="color:var(--muted);margin-top:8px"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="127a777e7e7d52657d7c767760647b7e7e733c776a737f627e77">[email&#160;protected]</a><br>+91 98765 43210</div>
+			</div>
+		</div>
+		<div class="container bottom-bar">
+			<div style="color:var(--muted)">© 2026 WonderVilla. All rights reserved.</div>
+			<div style="color:var(--muted)">Privacy • Terms</div>
+		</div>
+	</footer>
+
+	<!-- WHATSAPP -->
+	<a class="wa" href="https://wa.me/916299991463" target="_blank" aria-label="WhatsApp">💬</a>
+
+
+<!-- Modal overlay & box -->
+<div id="modal-overlay" onclick="closeModal()" style="
+	display:none; position:fixed; inset:0; 
+	background:rgba(0,0,0,0.7); z-index:1000;
+	backdrop-filter:blur(4px); opacity:0; transition:opacity 220ms ease;"></div>
+
+<div id="modal-box" style="
+	display:none; position:fixed; 
+	top:50%; left:50%; 
+	transform:translate(-50%,-50%) scale(0.96);
+	background:#112240; 
+	border:1px solid rgba(201,168,76,0.4);
+	border-radius:20px; padding:0;
+	width:90%; max-width:540px;
+	z-index:1001; overflow:hidden; opacity:0; transition:opacity 220ms ease, transform 220ms ease;">
+  
+	<img id="modal-img" src="" alt="" style="
+		width:100%; height:220px; 
+		object-fit:cover; display:block;"/>
+  
+	<div style="padding:32px;">
+		<span id="modal-badge" style="
+			background:#C9A84C; color:#0A1628;
+			font-size:11px; font-weight:700;
+			padding:4px 12px; border-radius:20px;
+			letter-spacing:1px;"></span>
+    
+		<h3 id="modal-title" style="
+			font-family:'Playfair Display',serif; 
+			font-size:26px; color:white; 
+			margin:12px 0 6px;"></h3>
+    
+		<p id="modal-location" style="
+			color:rgba(255,255,255,0.5); 
+			font-size:14px; margin-bottom:16px;"></p>
+    
+		<p id="modal-desc" style="
+			color:rgba(255,255,255,0.65); 
+			font-size:14px; line-height:1.7; 
+			margin-bottom:20px;"></p>
+
+		<div id="modal-details" style="
+			display:flex; gap:20px;
+			padding:16px 0;
+			border-top:1px solid rgba(255,255,255,0.1);
+			border-bottom:1px solid rgba(255,255,255,0.1);
+			margin-bottom:20px;
+			color:rgba(255,255,255,0.6);
+			font-size:13px;"></div>
+
+		<div style="
+			display:flex; 
+			justify-content:space-between; 
+			align-items:center;">
+			<span id="modal-price" style="
+				font-family:'Playfair Display',serif;
+				font-size:28px; color:#C9A84C; 
+				font-weight:700;"></span>
+			<button class="request-btn" style="
+				background:#C9A84C; color:#0A1628;
+				border:none; padding:12px 28px;
+				border-radius:8px; font-weight:700;
+				font-size:14px; cursor:pointer;">
+				Request Callback →</button>
+		</div>
+	</div>
+
+	<span onclick="closeModal()" style="
+		position:absolute; top:16px; right:16px;
+		font-size:22px; cursor:pointer; 
+		color:white; background:rgba(0,0,0,0.5);
+		width:32px; height:32px; border-radius:50%;
+		display:flex; align-items:center; 
+		justify-content:center;">✕</span>
+</div>
+
+	<!-- Feature cards simple modal (separate from property modal) -->
+	<div id="feature-overlay" onclick="closeFeatureModal()" style="
+		display:none; position:fixed; inset:0; 
+		background:rgba(0,0,0,0.7); z-index:9998;
+		backdrop-filter:blur(4px);"></div>
+
+	<div id="feature-modal" style="
+		display:none; position:fixed; 
+		top:50%; left:50%; 
+		transform:translate(-50%,-50%);
+		background:#112240; 
+		border:1px solid rgba(201,168,76,0.4);
+		border-radius:20px; padding:40px;
+		width:90%; max-width:480px;
+		z-index:9999; text-align:center;">
+  
+		<div id="feature-icon" style="
+			font-size:52px; margin-bottom:16px;"></div>
+  
+		<h3 id="feature-title" style="
+			font-family:'Playfair Display',serif; 
+			font-size:24px; color:white; 
+			margin-bottom:14px;"></h3>
+  
+		<p id="feature-desc" style="
+			color:rgba(255,255,255,0.65); 
+			font-size:15px; line-height:1.7; 
+			margin-bottom:28px;"></p>
+  
+		<button onclick="closeFeatureModal()" style="
+			background:#C9A84C; color:#0A1628;
+			border:none; padding:12px 32px;
+			border-radius:8px; font-weight:700;
+			font-size:14px; cursor:pointer;">
+		
